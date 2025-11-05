@@ -1,0 +1,5 @@
+# Node modules
+gemini-flash-api/node_modules/
+
+# Environment variables
+gemini-flash-api/.env
